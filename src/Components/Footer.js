@@ -22,6 +22,7 @@ const Footer = () => {
                         <li>Portofolio</li>
                         <li>Me contacter</li>
                         <li>Mentions légales</li>
+                        <li>Politique de confidentialité</li>
                     </ul>
                 </section>
                 <section className="recent-projects">    
